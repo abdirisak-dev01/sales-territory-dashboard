@@ -1,0 +1,241 @@
+account_id,account_name,segment,territory,rep_id,employees,revenue_2025,revenue_2026,last_order,days_since_order,categories_bought,categories,growth,priority_score,action
+A218,Ironwood Distribution,Enterprise,Greater Minnesota,R05,149,566327.54,59633.72,2026-02-06,328,2,"Laptops & Devices,Cloud Services",-0.8947,95.2,Win back
+A080,Maple Industries,Enterprise,Greater Minnesota,R05,671,404929.12,81545.37,2026-08-22,131,1,Cloud Services,-0.7986,91.0,Save
+A029,Northstar Holdings,Enterprise,South Metro,R02,187,319484.83,0.0,2025-12-18,378,2,"Networking,Cloud Services",-1.0,89.3,Win back
+A219,Falcon Financial,Enterprise,Greater Minnesota,R05,473,296321.93,137049.8,2026-06-04,210,5,"Printers & Accessories,Cloud Services,Software Licenses,Laptops & Devices,Networking",-0.5375,79.4,Win back
+A189,Falcon Health Partners,Healthcare,Greater Minnesota,R05,207,152101.86,0.0,2025-11-27,399,1,Printers & Accessories,-1.0,79.0,Win back
+A121,Silverleaf Holdings,Enterprise,South Metro,R02,118,193189.6,101431.42,2026-11-30,31,1,Cloud Services,-0.475,76.5,Save
+A141,Copper City Services,Government,West Metro,R04,598,107849.15,19658.5,2026-01-02,363,1,Cloud Services,-0.8177,75.8,Win back
+A030,Prairie Financial,Enterprise,Greater Minnesota,R05,2772,188771.45,100577.05,2026-12-22,9,1,Networking,-0.4672,75.7,Save
+A127,Falcon Medical Center,Healthcare,East Metro,R03,550,125159.71,0.0,2025-11-30,396,1,Cloud Services,-1.0,75.4,Win back
+A103,Northstar Health Partners,Healthcare,Greater Minnesota,R05,266,176144.52,77460.08,2026-10-31,61,1,Software Licenses,-0.5602,74.7,Save
+A090,Summit Medical Center,Healthcare,East Metro,R03,933,100682.55,20259.13,2026-07-04,180,1,Software Licenses,-0.7988,74.6,Win back
+A048,Oakridge Clinic,Healthcare,Greater Minnesota,R05,509,104395.58,34318.78,2026-07-01,183,2,"Security,Printers & Accessories",-0.6713,73.5,Win back
+A044,Lakeview School District,Education,Greater Minnesota,R05,877,80256.19,28561.88,2026-04-23,252,1,Cloud Services,-0.6441,73.1,Win back
+A050,Falcon Technologies,Enterprise,North Metro,R01,341,97288.9,0.0,2025-06-29,550,1,Printers & Accessories,-1.0,72.1,Win back
+A014,Falcon Distribution,Enterprise,Greater Minnesota,R05,440,190040.14,140040.78,2026-12-06,25,1,Software Licenses,-0.2631,71.6,Save
+A036,Northstar Clinic,Healthcare,South Metro,R02,698,206161.72,127181.44,2026-12-18,13,2,"Printers & Accessories,Security",-0.3831,71.5,Save
+A223,Pinecrest Financial,Enterprise,East Metro,R03,1687,256499.51,168171.76,2026-12-11,20,2,"Laptops & Devices,Networking",-0.3444,71.5,Save
+A207,Falcon Public Works,Government,West Metro,R04,172,134713.97,58987.71,2026-11-27,34,1,Security,-0.5621,70.2,Save
+A211,Prairie Technologies,Enterprise,South Metro,R02,110,389344.6,456938.61,2026-12-24,7,1,Networking,0.1736,70.0,Cross-sell
+A128,Copper Manufacturing,Mid-Market,East Metro,R03,523,115300.43,0.0,2025-12-16,380,2,"Laptops & Devices,Software Licenses",-1.0,69.8,Win back
+A009,Meadow Learning Center,Education,North Metro,R01,397,114197.03,0.0,2025-11-30,396,2,"Cloud Services,Networking",-1.0,69.5,Win back
+A043,Aspen Family Care,Healthcare,North Metro,R01,511,76864.94,7813.43,2026-01-02,363,1,Security,-0.8983,69.0,Win back
+A070,Bluewater Clinic,Healthcare,West Metro,R04,234,60912.18,42788.99,2026-03-17,289,2,"Networking,Cloud Services",-0.2975,68.7,Win back
+A042,Ironwood Technologies,Enterprise,North Metro,R01,503,258380.84,303576.83,2026-12-26,5,1,Cloud Services,0.1749,68.3,Cross-sell
+A167,Oakridge City Services,Government,East Metro,R03,651,72550.91,22331.45,2026-01-29,336,2,"Cloud Services,Software Licenses",-0.6922,67.3,Win back
+A100,Copper Clinic,Healthcare,South Metro,R02,160,185672.43,166931.43,2026-11-03,58,1,Printers & Accessories,-0.1009,67.2,Cross-sell
+A147,Copper Financial,Enterprise,Greater Minnesota,R05,418,191344.16,177718.7,2026-12-20,11,1,Laptops & Devices,-0.0712,66.5,Cross-sell
+A161,Aspen Clinic,Healthcare,West Metro,R04,664,276378.43,205769.5,2026-11-04,57,3,"Printers & Accessories,Cloud Services,Software Licenses",-0.2555,66.5,Save
+A046,Copper Credit Union,Mid-Market,West Metro,R04,83,40096.51,25208.35,2026-02-25,309,1,Software Licenses,-0.3713,66.0,Win back
+A112,Willow Holdings,Enterprise,East Metro,R03,556,135407.21,327874.65,2026-10-20,72,1,Cloud Services,1.4214,66.0,Cross-sell
+A057,Falcon Holdings,Enterprise,West Metro,R04,700,247367.44,494310.51,2026-11-14,47,2,"Cloud Services,Security",0.9983,65.8,Cross-sell
+A086,Harbor Distribution,Enterprise,Greater Minnesota,R05,362,215177.07,242164.81,2026-11-30,31,1,Printers & Accessories,0.1254,65.8,Cross-sell
+A169,Redwing Industries,Enterprise,East Metro,R03,254,293050.44,411738.53,2026-11-30,31,2,"Software Licenses,Printers & Accessories",0.405,65.6,Cross-sell
+A051,Lakeview Supply Co,Mid-Market,West Metro,R04,218,84757.36,51637.67,2026-05-22,223,4,"Networking,Software Licenses,Printers & Accessories,Security",-0.3908,65.1,Win back
+A055,Harbor Foods,Mid-Market,East Metro,R03,1399,82305.04,21816.47,2026-12-11,20,1,Networking,-0.7349,65.0,Save
+A077,Maple Financial,Enterprise,West Metro,R04,477,157084.97,145826.27,2026-12-21,10,1,Software Licenses,-0.0717,64.7,Cross-sell
+A015,Maple School District,Education,North Metro,R01,271,57498.08,313851.92,2026-10-18,74,1,Cloud Services,4.4585,64.6,Cross-sell
+A231,Granite Financial,Enterprise,North Metro,R01,533,289488.33,305435.22,2026-12-16,15,2,"Networking,Software Licenses",0.0551,64.5,Cross-sell
+A164,Willow Industries,Enterprise,West Metro,R04,424,162216.97,367634.69,2026-11-20,41,2,"Laptops & Devices,Networking",1.2663,63.9,Cross-sell
+A047,Harbor Medical Center,Healthcare,North Metro,R01,267,50467.24,103103.83,2026-07-02,182,5,"Printers & Accessories,Security,Cloud Services,Networking,Laptops & Devices",1.043,63.6,Win back
+A085,Prairie Industries,Enterprise,South Metro,R02,519,320876.05,240398.14,2026-12-04,27,4,"Printers & Accessories,Security,Software Licenses,Laptops & Devices",-0.2508,63.6,Save
+A131,Redwing Financial,Enterprise,South Metro,R02,447,258856.76,261532.43,2026-12-18,13,2,"Cloud Services,Laptops & Devices",0.0103,63.5,Cross-sell
+A125,Cedar Family Care,Healthcare,West Metro,R04,340,246990.28,246505.73,2026-07-23,161,2,"Laptops & Devices,Cloud Services",-0.002,63.4,Cross-sell
+A216,Lakeview Logistics,Mid-Market,South Metro,R02,508,73273.36,0.0,2025-11-03,423,2,"Security,Software Licenses",-1.0,63.1,Win back
+A020,Granite County Office,Government,North Metro,R01,230,142155.27,167498.91,2026-10-25,67,1,Software Licenses,0.1783,62.9,Cross-sell
+A045,Summit Holdings,Enterprise,East Metro,R03,280,222913.09,257041.4,2026-12-20,11,2,"Cloud Services,Printers & Accessories",0.1531,62.7,Cross-sell
+A162,Riverbend Medical Center,Healthcare,South Metro,R02,511,153946.21,122862.55,2026-12-19,12,2,"Laptops & Devices,Security",-0.2019,62.7,Save
+A002,Bluewater Holdings,Enterprise,South Metro,R02,322,389755.57,271551.13,2026-10-27,65,5,"Printers & Accessories,Networking,Software Licenses,Security,Laptops & Devices",-0.3033,62.5,Save
+A177,Maple Medical Center,Healthcare,West Metro,R04,371,189171.16,280154.61,2026-11-12,49,2,"Security,Networking",0.481,62.5,Cross-sell
+A089,Maple Technologies,Enterprise,Greater Minnesota,R05,462,208340.83,239042.11,2026-11-09,52,2,"Security,Cloud Services",0.1474,61.6,Cross-sell
+A006,Silverleaf Community College,Education,Greater Minnesota,R05,147,145116.04,45508.98,2026-11-12,49,4,"Laptops & Devices,Networking,Cloud Services,Security",-0.6864,61.5,Save
+A209,Pinecrest Learning Center,Education,North Metro,R01,231,105305.79,53849.78,2026-12-02,29,2,"Printers & Accessories,Cloud Services",-0.4886,61.5,Save
+A226,Lakeview Community College,Education,East Metro,R03,155,113988.55,61864.06,2026-12-12,19,2,"Laptops & Devices,Networking",-0.4573,61.2,Save
+A012,Cedar Engineering,Mid-Market,West Metro,R04,827,109083.81,168184.41,2026-12-03,28,1,Security,0.5418,60.8,Cross-sell
+A016,Aspen Financial,Enterprise,East Metro,R03,627,301508.93,301535.16,2026-08-08,145,3,"Software Licenses,Laptops & Devices,Networking",0.0001,60.8,Grow
+A194,Ironwood Credit Union,Mid-Market,Greater Minnesota,R05,371,90584.1,28799.9,2026-07-13,171,2,"Software Licenses,Printers & Accessories",-0.6821,60.6,Save
+A072,Maple Clinic,Healthcare,East Metro,R03,185,130843.28,141918.31,2026-07-29,155,1,Cloud Services,0.0846,60.4,Cross-sell
+A060,Summit Academy,Education,South Metro,R02,352,121418.24,104705.01,2026-12-10,21,1,Printers & Accessories,-0.1377,60.2,Cross-sell
+A083,Lakeview Builders,Mid-Market,Greater Minnesota,R05,381,53691.38,0.0,2025-12-11,385,2,"Software Licenses,Security",-1.0,60.2,Win back
+A150,Redwing Holdings,Enterprise,Greater Minnesota,R05,152,160740.91,364843.11,2026-11-09,52,3,"Printers & Accessories,Networking,Software Licenses",1.2698,59.7,Grow
+A088,Harbor Logistics,Mid-Market,West Metro,R04,615,47475.63,0.0,2025-12-02,394,2,"Security,Software Licenses",-1.0,59.1,Win back
+A038,Redwing Manufacturing,Mid-Market,East Metro,R03,785,84894.03,49868.32,2026-11-28,33,1,Printers & Accessories,-0.4126,59.0,Save
+A069,Aspen Medical Center,Healthcare,East Metro,R03,464,125945.86,133851.58,2026-12-26,5,1,Cloud Services,0.0628,59.0,Cross-sell
+A041,Granite Learning Center,Education,West Metro,R04,293,77021.98,39512.48,2026-10-22,70,1,Cloud Services,-0.487,58.6,Save
+A097,Pinecrest Builders,Mid-Market,East Metro,R03,424,95415.43,49960.8,2026-12-06,25,2,"Software Licenses,Printers & Accessories",-0.4764,58.6,Save
+A124,Cedar School District,Education,West Metro,R04,414,85824.89,173065.03,2026-12-07,24,1,Cloud Services,1.0165,58.5,Cross-sell
+A165,Lakeview Medical Center,Healthcare,Greater Minnesota,R05,347,147833.4,105428.3,2026-12-21,10,3,"Networking,Laptops & Devices,Printers & Accessories",-0.2868,58.3,Save
+A222,Lakeview Law Office,Small Business,North Metro,R01,80,30517.29,2985.61,2026-02-12,322,1,Software Licenses,-0.9022,58.3,Win back
+A095,Riverbend Family Care,Healthcare,North Metro,R01,231,121574.02,171108.28,2026-07-13,171,2,"Printers & Accessories,Software Licenses",0.4074,57.9,Cross-sell
+A240,Copper Builders,Mid-Market,East Metro,R03,712,65476.04,29905.26,2026-12-14,17,1,Printers & Accessories,-0.5433,57.8,Save
+A106,Copper Learning Center,Education,East Metro,R03,374,64787.5,0.0,2025-11-24,402,3,"Laptops & Devices,Networking,Security",-1.0,57.6,Win back
+A174,Redwing Medical Center,Healthcare,North Metro,R01,364,49047.14,198655.82,2026-12-23,8,1,Cloud Services,3.0503,57.1,Cross-sell
+A081,Copper Distribution,Enterprise,Greater Minnesota,R05,280,115465.78,163415.89,2026-12-31,0,2,"Security,Networking",0.4153,57.0,Cross-sell
+A171,Copper Technologies,Enterprise,South Metro,R02,1927,184149.08,419216.72,2026-12-12,19,4,"Security,Networking,Laptops & Devices,Software Licenses",1.2765,57.0,Grow
+A004,Summit Learning Center,Education,Greater Minnesota,R05,118,113782.69,130347.77,2026-11-30,31,1,Laptops & Devices,0.1456,56.9,Cross-sell
+A204,Granite Holdings,Enterprise,Greater Minnesota,R05,375,156677.86,225949.7,2026-12-21,10,3,"Laptops & Devices,Security,Software Licenses",0.4421,56.8,Grow
+A120,Bluewater Community College,Education,North Metro,R01,171,50789.6,4021.8,2026-01-08,357,3,"Printers & Accessories,Cloud Services,Software Licenses",-0.9208,56.6,Win back
+A105,Lakeview Learning Center,Education,Greater Minnesota,R05,906,136429.83,130769.89,2026-12-29,2,2,"Printers & Accessories,Cloud Services",-0.0415,56.4,Cross-sell
+A119,Granite Engineering,Mid-Market,West Metro,R04,664,69286.1,157628.51,2026-10-27,65,1,Security,1.275,56.3,Cross-sell
+A152,Meadow Logistics,Mid-Market,South Metro,R02,149,110477.81,86771.8,2026-12-21,10,2,"Laptops & Devices,Security",-0.2146,56.2,Save
+A053,Copper Family Care,Healthcare,North Metro,R01,437,121334.53,149012.25,2026-11-11,50,2,"Networking,Software Licenses",0.2281,56.0,Cross-sell
+A154,Harbor Learning Center,Education,West Metro,R04,219,170032.53,98310.3,2026-10-14,78,5,"Software Licenses,Laptops & Devices,Cloud Services,Networking,Security",-0.4218,56.0,Save
+A098,Cedar Clinic,Healthcare,North Metro,R01,412,97571.63,172566.62,2026-12-11,20,2,"Networking,Cloud Services",0.7686,55.8,Cross-sell
+A191,Ironwood School District,Education,Greater Minnesota,R05,1753,131595.16,71933.67,2026-10-13,79,4,"Laptops & Devices,Printers & Accessories,Networking,Software Licenses",-0.4534,55.8,Save
+A117,Oakridge Health Partners,Healthcare,South Metro,R02,649,57185.04,39208.4,2026-06-18,196,5,"Cloud Services,Printers & Accessories,Software Licenses,Laptops & Devices,Networking",-0.3144,55.7,Win back
+A018,Bluewater City Services,Government,West Metro,R04,462,162307.53,161761.33,2026-12-28,3,3,"Networking,Security,Laptops & Devices",-0.0034,55.6,Grow
+A068,Falcon Builders,Mid-Market,North Metro,R01,1038,108624.85,160402.95,2026-11-22,39,2,"Laptops & Devices,Cloud Services",0.4767,55.6,Cross-sell
+A170,Summit Engineering,Mid-Market,North Metro,R01,138,69006.77,155540.19,2026-11-21,40,1,Networking,1.254,55.6,Cross-sell
+A064,Aspen Health Partners,Healthcare,West Metro,R04,512,138195.12,109562.56,2026-12-11,20,3,"Cloud Services,Printers & Accessories,Security",-0.2072,55.5,Save
+A142,Prairie Learning Center,Education,North Metro,R01,519,88906.96,35188.26,2026-12-30,1,3,"Cloud Services,Software Licenses,Printers & Accessories",-0.6042,55.1,Save
+A094,Maple Credit Union,Mid-Market,Greater Minnesota,R05,646,101008.19,115558.02,2026-12-09,22,1,Cloud Services,0.144,55.0,Cross-sell
+A116,Bluewater Bakery,Small Business,Greater Minnesota,R05,104,33610.09,0.0,2025-09-17,470,2,"Printers & Accessories,Networking",-1.0,54.8,Win back
+A143,Harbor Auto Group,Small Business,East Metro,R03,35,29778.03,3812.17,2026-12-13,18,1,Networking,-0.872,54.7,Save
+A193,Granite Family Care,Healthcare,West Metro,R04,266,119721.46,186666.04,2026-12-31,0,3,"Laptops & Devices,Security,Software Licenses",0.5592,54.7,Grow
+A205,Pinecrest Health Partners,Healthcare,Greater Minnesota,R05,160,147877.56,144829.84,2026-12-26,5,3,"Security,Printers & Accessories,Software Licenses",-0.0206,54.7,Grow
+A197,Aspen Learning Center,Education,West Metro,R04,407,102182.01,81262.25,2026-12-02,29,2,"Cloud Services,Printers & Accessories",-0.2047,54.2,Save
+A156,Harbor Builders,Mid-Market,South Metro,R02,177,45527.24,0.0,2025-11-02,424,3,"Networking,Security,Software Licenses",-1.0,53.9,Win back
+A031,Maple Health Partners,Healthcare,Greater Minnesota,R05,1219,194643.56,190314.02,2026-12-31,0,4,"Cloud Services,Networking,Printers & Accessories,Security",-0.0222,53.7,Grow
+A123,Harbor Community College,Education,Greater Minnesota,R05,2077,96093.44,33912.94,2026-12-31,0,4,"Cloud Services,Software Licenses,Printers & Accessories,Networking",-0.6471,53.7,Save
+A159,Willow Health Partners,Healthcare,North Metro,R01,328,176540.4,137657.36,2026-12-22,9,5,"Printers & Accessories,Networking,Security,Cloud Services,Laptops & Devices",-0.2203,53.7,Save
+A235,Ironwood County Office,Government,West Metro,R04,414,112763.55,140170.65,2026-12-08,23,2,"Cloud Services,Security",0.243,53.5,Cross-sell
+A033,Harbor Academy,Education,Greater Minnesota,R05,461,67738.69,119762.77,2026-11-22,39,1,Laptops & Devices,0.768,52.7,Cross-sell
+A019,Oakridge Manufacturing,Mid-Market,Greater Minnesota,R05,264,94554.14,61676.19,2026-11-13,48,3,"Software Licenses,Networking,Security",-0.3477,52.4,Save
+A178,Falcon Engineering,Mid-Market,Greater Minnesota,R05,429,51209.03,174787.76,2026-11-09,52,2,"Networking,Laptops & Devices",2.4132,51.8,Cross-sell
+A188,Summit School District,Education,East Metro,R03,286,17100.0,0.0,2025-10-23,434,1,Cloud Services,-1.0,51.7,Win back
+A111,Ironwood Dental Group,Small Business,Greater Minnesota,R05,37,15674.21,0.0,2025-09-23,464,1,Security,-1.0,51.5,Win back
+A134,Meadow Community College,Education,North Metro,R01,453,94316.18,127072.3,2026-12-18,13,2,"Cloud Services,Networking",0.3473,51.4,Cross-sell
+A173,Copper Community College,Education,Greater Minnesota,R05,350,45507.35,117176.31,2026-10-12,80,1,Printers & Accessories,1.5749,51.3,Cross-sell
+A233,Maple Auto Group,Small Business,South Metro,R02,74,26038.81,0.0,2025-11-30,396,2,"Cloud Services,Networking",-1.0,51.0,Win back
+A075,Maple Bakery,Small Business,East Metro,R03,118,12771.43,0.0,2025-10-11,446,1,Cloud Services,-1.0,50.8,Win back
+A151,Redwing Family Care,Healthcare,South Metro,R02,205,98581.42,113358.73,2026-10-31,61,2,"Printers & Accessories,Laptops & Devices",0.1499,50.8,Cross-sell
+A184,Falcon School District,Education,West Metro,R04,433,71438.62,187697.72,2026-12-16,15,3,"Security,Printers & Accessories,Networking",1.6274,50.8,Grow
+A074,Prairie Community College,Education,West Metro,R04,1024,77312.61,80158.1,2026-12-21,10,1,Networking,0.0368,50.6,Cross-sell
+A110,Granite Academy,Education,West Metro,R04,158,59773.17,150829.15,2026-11-05,56,2,"Networking,Printers & Accessories",1.5234,50.6,Cross-sell
+A215,Copper Printing,Small Business,East Metro,R03,53,8109.81,3469.25,2026-05-29,216,1,Printers & Accessories,-0.5722,50.6,Win back
+A107,Copper Insurance,Small Business,East Metro,R03,45,8437.94,2158.36,2026-02-20,314,1,Networking,-0.7442,50.4,Win back
+A122,Willow Clinic,Healthcare,East Metro,R03,320,78389.16,59758.59,2026-09-16,106,2,"Printers & Accessories,Security",-0.2377,50.4,Save
+A172,Lakeview Clinic,Healthcare,Greater Minnesota,R05,178,103970.14,150667.07,2026-12-11,20,3,"Cloud Services,Security,Laptops & Devices",0.4491,50.3,Grow
+A196,Granite Technologies,Enterprise,South Metro,R02,343,120434.19,346688.92,2026-11-13,48,5,"Software Licenses,Printers & Accessories,Cloud Services,Laptops & Devices,Networking",1.8787,50.3,Grow
+A011,Lakeview Realty,Small Business,North Metro,R01,27,21737.12,2286.55,2026-03-04,302,2,"Laptops & Devices,Software Licenses",-0.8948,50.2,Win back
+A023,Prairie Credit Union,Mid-Market,South Metro,R02,1171,47269.55,109452.26,2026-12-22,9,1,Networking,1.3155,50.2,Cross-sell
+A166,Maple Builders,Mid-Market,North Metro,R01,405,47538.1,27928.89,2026-10-22,70,1,Security,-0.4125,49.7,Save
+A198,Redwing Engineering,Mid-Market,West Metro,R04,469,57140.98,231934.87,2026-12-29,2,4,"Software Licenses,Security,Networking,Printers & Accessories",3.059,49.5,Grow
+A079,Northstar City Services,Government,North Metro,R01,210,42041.02,111482.92,2026-10-30,62,1,Security,1.6518,49.4,Cross-sell
+A229,Bluewater Law Office,Small Business,North Metro,R01,117,19938.37,1358.52,2026-01-29,336,2,"Networking,Security",-0.9319,48.9,Win back
+A054,Meadow Academy,Education,Greater Minnesota,R05,793,73283.98,77309.64,2026-11-14,47,1,Laptops & Devices,0.0549,48.8,Cross-sell
+A115,Willow Builders,Mid-Market,Greater Minnesota,R05,364,38993.77,2947.44,2026-01-11,354,4,"Laptops & Devices,Printers & Accessories,Cloud Services,Networking",-0.9244,48.8,Win back
+A225,Meadow School District,Education,North Metro,R01,222,67262.02,203974.61,2026-11-24,37,4,"Software Licenses,Laptops & Devices,Printers & Accessories,Security",2.0325,48.2,Grow
+A028,Pinecrest Credit Union,Mid-Market,Greater Minnesota,R05,77,58561.54,40102.42,2026-10-06,86,2,"Software Licenses,Laptops & Devices",-0.3152,48.0,Save
+A185,Silverleaf Learning Center,Education,North Metro,R01,161,68926.82,107460.97,2026-11-17,44,2,"Printers & Accessories,Networking",0.5591,47.7,Cross-sell
+A035,Pinecrest Manufacturing,Mid-Market,South Metro,R02,1430,64644.78,61007.06,2026-12-03,28,1,Security,-0.0563,47.3,Cross-sell
+A063,Ironwood Learning Center,Education,Greater Minnesota,R05,252,117000.73,80913.57,2026-11-13,48,5,"Cloud Services,Networking,Security,Software Licenses,Laptops & Devices",-0.3084,47.2,Save
+A096,Willow Community College,Education,Greater Minnesota,R05,175,105455.43,81816.9,2026-12-28,3,4,"Printers & Accessories,Networking,Laptops & Devices,Software Licenses",-0.2242,47.2,Save
+A039,Aspen Public Works,Government,North Metro,R01,201,92017.62,65291.29,2026-12-28,3,4,"Security,Printers & Accessories,Cloud Services,Laptops & Devices",-0.2904,47.1,Save
+A202,Riverbend Printing,Small Business,South Metro,R02,78,12966.49,0.0,2025-10-31,426,2,"Printers & Accessories,Software Licenses",-1.0,47.0,Win back
+A140,Ironwood Law Office,Small Business,East Metro,R03,30,9284.28,0.0,2025-12-09,387,2,"Software Licenses,Networking",-1.0,46.2,Win back
+A227,Oakridge Bakery,Small Business,Greater Minnesota,R05,55,34003.79,20588.35,2026-12-30,1,1,Security,-0.3945,46.2,Save
+A148,Copper Engineering,Mid-Market,West Metro,R04,643,107397.56,70710.36,2026-11-16,45,5,"Cloud Services,Security,Networking,Printers & Accessories,Software Licenses",-0.3416,46.1,Save
+A153,Cedar City Services,Government,North Metro,R01,417,67741.55,55826.88,2026-08-26,127,2,"Security,Software Licenses",-0.1759,46.1,Cross-sell
+A180,Meadow Medical Center,Healthcare,South Metro,R02,449,100879.61,153023.57,2026-12-09,22,4,"Software Licenses,Laptops & Devices,Printers & Accessories,Security",0.5169,46.1,Grow
+A221,Summit Health Partners,Healthcare,East Metro,R03,1013,77152.88,75092.3,2026-11-30,31,2,"Networking,Printers & Accessories",-0.0267,46.0,Cross-sell
+A163,Meadow Engineering,Mid-Market,North Metro,R01,248,96972.67,95769.04,2026-11-05,56,3,"Cloud Services,Networking,Software Licenses",-0.0124,45.5,Grow
+A175,Falcon Dental Group,Small Business,North Metro,R01,58,15470.79,7607.68,2026-03-15,291,3,"Printers & Accessories,Cloud Services,Laptops & Devices",-0.5083,45.5,Win back
+A076,Summit Builders,Mid-Market,North Metro,R01,102,77098.94,203244.26,2026-12-25,6,5,"Security,Cloud Services,Software Licenses,Laptops & Devices,Printers & Accessories",1.6361,45.3,Grow
+A007,Summit Credit Union,Mid-Market,West Metro,R04,347,65126.91,31861.84,2026-12-24,7,4,"Printers & Accessories,Laptops & Devices,Software Licenses,Networking",-0.5108,45.2,Save
+A236,Cedar Realty,Small Business,North Metro,R01,77,26857.67,14806.16,2026-06-14,200,5,"Cloud Services,Software Licenses,Printers & Accessories,Security,Laptops & Devices",-0.4487,44.6,Win back
+A052,Aspen Community College,Education,South Metro,R02,415,56657.27,176883.32,2026-10-07,85,4,"Software Licenses,Laptops & Devices,Cloud Services,Security",2.122,44.5,Grow
+A200,Aspen Academy,Education,East Metro,R03,276,41946.97,77526.46,2026-12-27,4,1,Printers & Accessories,0.8482,44.4,Cross-sell
+A214,Northstar Foods,Mid-Market,South Metro,R02,233,60948.69,82582.16,2026-12-12,19,2,"Networking,Security",0.3549,43.9,Cross-sell
+A132,Ironwood Bakery,Small Business,North Metro,R01,85,20261.98,8430.51,2026-09-22,100,1,Security,-0.5839,43.4,Save
+A187,Falcon Manufacturing,Mid-Market,West Metro,R04,211,92684.46,125961.24,2026-10-14,78,4,"Networking,Cloud Services,Printers & Accessories,Security",0.359,43.2,Grow
+A199,Northstar Insurance,Small Business,North Metro,R01,11,21329.67,9650.23,2026-09-11,111,1,Networking,-0.5476,42.9,Save
+A059,Riverbend Foods,Mid-Market,Greater Minnesota,R05,206,88281.81,57003.98,2026-11-30,31,5,"Printers & Accessories,Security,Cloud Services,Laptops & Devices,Networking",-0.3543,42.8,Save
+A040,Aspen Logistics,Mid-Market,East Metro,R03,711,75659.19,55513.8,2026-12-31,0,4,"Cloud Services,Security,Printers & Accessories,Laptops & Devices",-0.2663,42.4,Save
+A135,Cedar Foods,Mid-Market,East Metro,R03,330,85031.49,75749.2,2026-08-30,123,4,"Cloud Services,Networking,Security,Laptops & Devices",-0.1092,42.3,Grow
+A176,Summit Law Office,Small Business,Greater Minnesota,R05,27,27471.41,18316.64,2026-12-22,9,1,Software Licenses,-0.3332,42.3,Save
+A071,Willow Manufacturing,Mid-Market,Greater Minnesota,R05,542,59643.46,69231.03,2026-08-30,123,2,"Security,Laptops & Devices",0.1607,42.0,Cross-sell
+A062,Ironwood Supply Co,Mid-Market,West Metro,R04,565,93396.29,101128.23,2026-12-20,11,4,"Networking,Security,Laptops & Devices,Cloud Services",0.0828,41.5,Grow
+A022,Summit Insurance,Small Business,North Metro,R01,100,17245.91,4473.12,2026-03-08,298,4,"Networking,Security,Software Licenses,Cloud Services",-0.7406,41.3,Win back
+A025,Willow Family Care,Healthcare,South Metro,R02,541,43576.67,80530.15,2026-11-28,33,2,"Printers & Accessories,Security",0.848,41.2,Cross-sell
+A058,Redwing City Services,Government,Greater Minnesota,R05,291,38861.62,33420.73,2026-12-24,7,1,Security,-0.14,40.9,Cross-sell
+A037,Riverbend Academy,Education,East Metro,R03,399,81396.96,73457.09,2026-12-10,21,4,"Printers & Accessories,Security,Networking,Cloud Services",-0.0975,40.7,Grow
+A192,Lakeview Health Partners,Healthcare,West Metro,R04,2048,108001.0,131461.36,2026-12-01,30,5,"Networking,Laptops & Devices,Printers & Accessories,Security,Software Licenses",0.2172,40.7,Grow
+A168,Northstar Learning Center,Education,South Metro,R02,1072,37813.59,54213.73,2026-12-29,2,1,Security,0.4337,40.2,Cross-sell
+A230,Pinecrest Law Office,Small Business,West Metro,R04,112,24705.98,17252.44,2026-10-30,62,1,Printers & Accessories,-0.3017,40.1,Save
+A145,Redwing Academy,Education,Greater Minnesota,R05,535,35418.53,54835.49,2026-07-25,159,1,Software Licenses,0.5482,40.0,Cross-sell
+A093,Pinecrest Clinic,Healthcare,Greater Minnesota,R05,349,63917.46,75466.97,2026-11-25,36,3,"Cloud Services,Security,Networking",0.1807,39.7,Grow
+A013,Harbor Water District,Government,South Metro,R02,779,53517.56,44101.11,2026-12-18,13,3,"Software Licenses,Cloud Services,Networking",-0.176,39.6,Grow
+A183,Ironwood Manufacturing,Mid-Market,East Metro,R03,440,14895.15,73774.0,2026-12-17,14,1,Printers & Accessories,3.9529,39.6,Cross-sell
+A109,Meadow Law Office,Small Business,South Metro,R02,68,22377.12,14794.71,2026-12-06,25,1,Cloud Services,-0.3388,39.5,Save
+A114,Copper Auto Group,Small Business,South Metro,R02,45,37841.76,17045.02,2026-10-29,63,4,"Networking,Laptops & Devices,Cloud Services,Printers & Accessories",-0.5496,39.3,Save
+A139,Maple Supply Co,Mid-Market,South Metro,R02,219,44838.18,67673.58,2026-10-22,70,2,"Printers & Accessories,Laptops & Devices",0.5093,39.3,Cross-sell
+A136,Willow Printing,Small Business,North Metro,R01,115,18608.77,10478.94,2026-12-03,28,1,Networking,-0.4369,39.1,Save
+A133,Oakridge Dental Group,Small Business,West Metro,R04,54,34102.44,30913.96,2026-12-10,21,1,Printers & Accessories,-0.0935,38.6,Cross-sell
+A003,Redwing Law Office,Small Business,East Metro,R03,48,25026.75,10483.63,2026-12-27,4,3,"Cloud Services,Security,Laptops & Devices",-0.5811,38.4,Save
+A049,Riverbend Realty,Small Business,South Metro,R02,70,34566.7,32095.81,2026-12-11,20,1,Networking,-0.0715,38.4,Cross-sell
+A228,Meadow Clinic,Healthcare,East Metro,R03,459,76949.56,130050.32,2026-12-15,16,5,"Software Licenses,Networking,Cloud Services,Security,Laptops & Devices",0.6901,38.4,Grow
+A208,Silverleaf Engineering,Mid-Market,South Metro,R02,328,32298.76,47281.66,2026-12-11,20,1,Networking,0.4639,38.1,Cross-sell
+A118,Summit Foods,Mid-Market,South Metro,R02,413,49275.63,38585.71,2026-12-27,4,3,"Software Licenses,Networking,Laptops & Devices",-0.2169,37.9,Save
+A021,Northstar Realty,Small Business,North Metro,R01,50,17765.99,10618.75,2026-09-23,99,1,Cloud Services,-0.4023,37.7,Save
+A238,Prairie Realty,Small Business,East Metro,R03,139,23200.18,10274.32,2026-11-23,38,3,"Laptops & Devices,Networking,Security",-0.5571,36.8,Save
+A032,Harbor Public Works,Government,West Metro,R04,1407,84064.83,102886.61,2026-12-30,1,5,"Laptops & Devices,Software Licenses,Cloud Services,Networking,Printers & Accessories",0.2239,36.3,Grow
+A144,Falcon Supply Co,Mid-Market,South Metro,R02,601,43322.17,41234.84,2026-10-31,61,2,"Networking,Software Licenses",-0.0482,36.2,Cross-sell
+A182,Aspen Printing,Small Business,North Metro,R01,87,26347.71,19402.12,2026-10-28,64,2,"Security,Cloud Services",-0.2636,36.0,Save
+A206,Riverbend Builders,Mid-Market,West Metro,R04,373,41808.28,47864.6,2026-12-21,10,2,"Software Licenses,Cloud Services",0.1449,35.8,Cross-sell
+A104,Cedar Logistics,Mid-Market,Greater Minnesota,R05,734,26108.45,34694.09,2026-12-16,15,1,Security,0.3288,35.4,Cross-sell
+A082,Copper Supply Co,Mid-Market,East Metro,R03,780,41539.74,45604.23,2026-12-16,15,2,"Software Licenses,Printers & Accessories",0.0978,35.2,Cross-sell
+A091,Maple Insurance,Small Business,East Metro,R03,35,29783.05,30585.86,2026-12-31,0,1,Cloud Services,0.027,35.2,Cross-sell
+A146,Lakeview Credit Union,Mid-Market,Greater Minnesota,R05,654,52103.75,82693.51,2026-12-18,13,4,"Printers & Accessories,Security,Cloud Services,Laptops & Devices",0.5871,34.9,Grow
+A024,Granite Realty,Small Business,North Metro,R01,99,34681.17,44903.12,2026-12-13,18,2,"Laptops & Devices,Networking",0.2947,34.3,Cross-sell
+A027,Granite Printing,Small Business,North Metro,R01,53,24139.22,28787.52,2026-12-25,6,1,Software Licenses,0.1926,34.0,Cross-sell
+A157,Prairie Logistics,Mid-Market,Greater Minnesota,R05,368,55547.57,38391.73,2026-11-08,53,5,"Printers & Accessories,Cloud Services,Networking,Security,Laptops & Devices",-0.3088,33.9,Save
+A160,Granite Media,Small Business,Greater Minnesota,R05,40,17495.36,7804.56,2026-11-28,33,3,"Laptops & Devices,Printers & Accessories,Cloud Services",-0.5539,33.2,Save
+A232,Cedar Supply Co,Mid-Market,Greater Minnesota,R05,355,35606.97,36811.63,2026-08-30,123,2,"Laptops & Devices,Software Licenses",0.0338,32.9,Cross-sell
+A130,Maple Foods,Mid-Market,East Metro,R03,681,42244.07,51830.94,2026-12-19,12,3,"Networking,Printers & Accessories,Cloud Services",0.2269,32.8,Grow
+A181,Summit Public Works,Government,East Metro,R03,93,60175.24,89071.65,2026-12-07,24,5,"Cloud Services,Printers & Accessories,Security,Laptops & Devices,Networking",0.4802,32.5,Grow
+A190,Falcon Printing,Small Business,West Metro,R04,39,15911.53,29978.07,2026-12-04,27,1,Software Licenses,0.884,32.5,Cross-sell
+A137,Willow Logistics,Mid-Market,East Metro,R03,562,43649.59,34308.77,2026-12-07,24,4,"Networking,Software Licenses,Laptops & Devices,Printers & Accessories",-0.214,32.1,Save
+A213,Maple Realty,Small Business,South Metro,R02,18,18787.56,17191.33,2026-10-10,82,1,Cloud Services,-0.085,31.7,Cross-sell
+A001,Aspen Law Office,Small Business,North Metro,R01,163,21450.77,21930.63,2026-12-26,5,1,Software Licenses,0.0224,31.5,Cross-sell
+A210,Silverleaf Law Office,Small Business,West Metro,R04,37,23828.12,31814.98,2026-12-22,9,2,"Laptops & Devices,Software Licenses",0.3352,31.0,Cross-sell
+A155,Redwing Insurance,Small Business,South Metro,R02,29,19423.31,20195.82,2026-11-24,37,1,Software Licenses,0.0398,30.0,Cross-sell
+A078,Maple Community College,Education,South Metro,R02,124,20712.54,57927.39,2026-10-07,85,3,"Printers & Accessories,Security,Laptops & Devices",1.7967,29.9,Grow
+A065,Pinecrest Bakery,Small Business,South Metro,R02,89,16444.37,9444.19,2026-10-15,77,3,"Printers & Accessories,Laptops & Devices,Software Licenses",-0.4257,29.6,Save
+A149,Cedar Bakery,Small Business,South Metro,R02,40,20583.69,29106.12,2026-12-29,2,2,"Software Licenses,Printers & Accessories",0.414,29.5,Cross-sell
+A217,Ironwood Community College,Education,East Metro,R03,386,37895.82,38509.47,2026-08-22,131,3,"Laptops & Devices,Security,Software Licenses",0.0162,29.5,Grow
+A017,Maple Family Care,Healthcare,Greater Minnesota,R05,357,47487.95,46059.53,2026-11-12,49,4,"Laptops & Devices,Printers & Accessories,Networking,Cloud Services",-0.0301,29.3,Grow
+A108,Silverleaf Auto Group,Small Business,East Metro,R03,76,14378.39,33622.51,2026-12-14,17,2,"Software Licenses,Cloud Services",1.3384,29.3,Cross-sell
+A067,Cedar Manufacturing,Mid-Market,East Metro,R03,1297,33389.98,61104.13,2026-10-22,70,4,"Printers & Accessories,Cloud Services,Software Licenses,Networking",0.83,29.0,Grow
+A195,Prairie Printing,Small Business,Greater Minnesota,R05,36,18288.78,25599.35,2026-10-22,70,2,"Printers & Accessories,Software Licenses",0.3997,27.7,Cross-sell
+A138,Ironwood Insurance,Small Business,Greater Minnesota,R05,46,20913.3,20204.34,2026-08-28,125,2,"Laptops & Devices,Cloud Services",-0.0339,27.4,Cross-sell
+A034,Willow Realty,Small Business,Greater Minnesota,R05,41,27700.12,22592.63,2026-10-28,64,4,"Networking,Printers & Accessories,Security,Software Licenses",-0.1844,27.3,Grow
+A087,Ironwood Printing,Small Business,Greater Minnesota,R05,44,14195.63,18057.6,2026-12-16,15,1,Software Licenses,0.2721,26.9,Cross-sell
+A237,Copper Realty,Small Business,West Metro,R04,44,25928.76,15160.15,2026-08-19,134,5,"Networking,Printers & Accessories,Cloud Services,Software Licenses,Security",-0.4153,26.7,Save
+A026,Meadow Foods,Mid-Market,South Metro,R02,233,35351.52,47923.79,2026-10-21,71,4,"Software Licenses,Security,Printers & Accessories,Cloud Services",0.3556,26.5,Grow
+A186,Prairie Law Office,Small Business,Greater Minnesota,R05,176,23824.29,13670.55,2026-10-26,66,5,"Cloud Services,Software Licenses,Networking,Printers & Accessories,Security",-0.4262,26.4,Save
+A073,Copper Bakery,Small Business,North Metro,R01,42,11980.51,18024.6,2026-10-23,69,1,Laptops & Devices,0.5045,26.3,Cross-sell
+A056,Meadow Insurance,Small Business,South Metro,R02,46,16587.17,21987.71,2026-11-29,32,2,"Laptops & Devices,Security",0.3256,25.8,Cross-sell
+A126,Harbor Realty,Small Business,South Metro,R02,83,13669.66,14194.28,2026-12-16,15,1,Cloud Services,0.0384,25.4,Cross-sell
+A158,Oakridge Insurance,Small Business,South Metro,R02,152,12229.58,14963.11,2026-12-31,0,1,Security,0.2235,25.2,Cross-sell
+A239,Silverleaf Insurance,Small Business,South Metro,R02,18,19602.68,13379.31,2026-12-03,28,4,"Software Licenses,Networking,Security,Cloud Services",-0.3175,25.2,Save
+A099,Summit Community College,Education,East Metro,R03,355,23520.24,44624.66,2026-12-18,13,4,"Software Licenses,Printers & Accessories,Networking,Cloud Services",0.8973,24.5,Grow
+A212,Cedar Law Office,Small Business,North Metro,R01,117,10627.34,12960.59,2026-12-19,12,1,Software Licenses,0.2196,24.0,Cross-sell
+A010,Copper Dental Group,Small Business,Greater Minnesota,R05,98,20438.5,11863.49,2026-10-11,81,5,"Security,Cloud Services,Printers & Accessories,Networking,Software Licenses",-0.4196,23.7,Save
+A084,Northstar Law Office,Small Business,Greater Minnesota,R05,68,16047.89,16629.61,2026-12-17,14,2,"Software Licenses,Networking",0.0362,23.5,Cross-sell
+A234,Redwing Dental Group,Small Business,South Metro,R02,71,19989.43,22535.61,2026-11-06,55,3,"Printers & Accessories,Security,Networking",0.1274,23.3,Grow
+A129,Redwing Media,Small Business,East Metro,R03,53,14325.7,8990.89,2026-12-12,19,4,"Software Licenses,Security,Printers & Accessories,Laptops & Devices",-0.3724,22.9,Save
+A203,Meadow Media,Small Business,South Metro,R02,54,14431.3,17275.41,2026-11-07,54,2,"Laptops & Devices,Security",0.1971,22.7,Cross-sell
+A101,Aspen Bakery,Small Business,East Metro,R03,126,7134.86,13879.4,2026-12-12,19,1,Security,0.9453,22.5,Cross-sell
+A092,Redwing Realty,Small Business,South Metro,R02,53,10530.18,14062.65,2026-12-10,21,2,"Printers & Accessories,Security",0.3355,20.4,Cross-sell
+A005,Silverleaf Printing,Small Business,West Metro,R04,62,10518.91,21854.71,2026-10-19,73,3,"Printers & Accessories,Laptops & Devices,Cloud Services",1.0777,19.3,Grow
+A224,Summit Dental Group,Small Business,South Metro,R02,75,13297.27,8086.72,2026-12-11,20,5,"Laptops & Devices,Cloud Services,Printers & Accessories,Security,Software Licenses",-0.3919,18.9,Save
+A061,Northstar Bakery,Small Business,East Metro,R03,55,6721.37,11874.48,2026-11-03,58,2,"Laptops & Devices,Security",0.7667,17.9,Cross-sell
+A066,Redwing Printing,Small Business,East Metro,R03,103,11072.98,10090.07,2026-12-25,6,3,"Security,Printers & Accessories,Software Licenses",-0.0888,17.4,Grow
+A008,Oakridge Law Office,Small Business,North Metro,R01,170,18052.17,29137.91,2026-12-21,10,5,"Security,Software Licenses,Printers & Accessories,Laptops & Devices,Networking",0.6141,16.9,Grow
+A113,Lakeview Bakery,Small Business,West Metro,R04,102,17271.14,29004.53,2026-12-10,21,5,"Cloud Services,Software Licenses,Security,Laptops & Devices,Printers & Accessories",0.6794,16.7,Grow
+A102,Northstar Printing,Small Business,North Metro,R01,87,11743.69,21671.15,2026-12-20,11,4,"Software Licenses,Laptops & Devices,Security,Cloud Services",0.8453,15.9,Grow
+A220,Bluewater Insurance,Small Business,East Metro,R03,67,5507.11,7809.3,2026-11-22,39,3,"Software Licenses,Laptops & Devices,Cloud Services",0.418,13.3,Grow
+A201,Lakeview Insurance,Small Business,Greater Minnesota,R05,84,5388.91,15247.6,2026-09-22,100,4,"Security,Networking,Cloud Services,Laptops & Devices",1.8294,10.3,Grow
+A179,Pinecrest Media,Small Business,South Metro,R02,59,8725.22,11015.41,2026-11-24,37,4,"Printers & Accessories,Security,Networking,Software Licenses",0.2625,10.1,Grow

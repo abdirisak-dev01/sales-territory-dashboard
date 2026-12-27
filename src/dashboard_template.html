@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Territory Dashboard · Abdirisak Omar</title>
+<meta name="description" content="Which sales territories are growing, which customers went quiet, and who to call first. Fictional sample data.">
+<style>
+.viz-root{color-scheme:light;--surface-0:#f6f6f4;--surface-1:#ffffff;--line:#e4e4e0;--text-primary:#191919;--text-secondary:#666666;
+  --series-1:#257de0;--pos:#257de0;--neg:#ec4647;--grid:#ececec}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])) .viz-root{color-scheme:dark;--surface-0:#121212;--surface-1:#191919;
+  --line:#2c2c2c;--text-primary:#efefef;--text-secondary:#9c9c9c;--series-1:#338ced;--pos:#338ced;--neg:#eb6263;--grid:#2a2a2a}}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.viz-root{min-height:100vh;background:var(--surface-0);color:var(--text-primary)}
+.wrap{max-width:1120px;margin:0 auto;padding:32px 20px 48px}
+h1{font-size:30px;margin:0 0 4px;letter-spacing:-.01em}
+.sub{color:var(--text-secondary);margin:0 0 22px;font-size:14px}
+.lede{font-size:16px;line-height:1.5;margin:0 0 22px;max-width:820px}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.tile,.card{background:var(--surface-1);border:1px solid var(--line);border-radius:12px}
+.tile{padding:16px}
+.tile .k{font-size:12.5px;color:var(--text-secondary)}
+.tile .v{font-size:28px;font-weight:700;margin-top:4px;font-variant-numeric:tabular-nums}
+.tile .d{font-size:13px;color:var(--text-secondary);margin-top:2px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px}
+.card{padding:18px}
+.card h2{font-size:15px;margin:0 0 2px}
+.card .note{font-size:12.5px;color:var(--text-secondary);margin:0 0 10px}
+svg text{font-family:inherit;font-size:12px;fill:var(--text-secondary)}
+svg .lbl{fill:var(--text-primary)}
+.tip{position:fixed;pointer-events:none;background:var(--surface-1);color:var(--text-primary);border:1px solid var(--line);
+  border-radius:8px;padding:8px 10px;font-size:12.5px;box-shadow:0 4px 16px rgba(0,0,0,.12);display:none;z-index:5;line-height:1.45}
+.filters{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:6px 0 10px}
+select{font:inherit;font-size:13px;padding:6px 8px;border-radius:8px;border:1px solid var(--line);background:var(--surface-1);color:var(--text-primary)}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th{text-align:left;color:var(--text-secondary);font-weight:600;border-bottom:1px solid var(--line);padding:7px 8px}
+td{border-bottom:1px solid var(--line);padding:7px 8px}
+td.n,th.n{text-align:right}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;border:1px solid var(--line)}
+.foot{color:var(--text-secondary);font-size:12.5px;margin-top:18px;line-height:1.5}
+a{color:var(--series-1)}
+@media (max-width:820px){.tiles{grid-template-columns:repeat(2,1fr)}.grid2{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="viz-root"><div class="wrap">
+  <h1>Sales Territory Dashboard</h1>
+  <p class="sub">Built by Abdirisak Omar · Fictional sample data: 240 accounts, Jan 2025 – Dec 2026 · Analysis date Dec 31, 2026</p>
+  <p class="lede" id="lede"></p>
+  <div class="tiles" id="tiles"></div>
+  <div class="grid2">
+    <div class="card"><h2>Revenue growth by territory, 2026 vs 2025</h2><p class="note">Blue = growing, red = shrinking</p><div id="terr"></div></div>
+    <div class="card"><h2>Monthly revenue</h2><p class="note">All territories, Jan 2025 – Dec 2026</p><div id="trend"></div></div>
+  </div>
+  <div class="grid2">
+    <div class="card"><h2>Recommended action per account</h2><p class="note">Every account gets one next step</p><div id="actions"></div></div>
+    <div class="card"><h2>Segments, 2026 vs 2025</h2><p class="note">Revenue and change by customer type</p><div id="segs"></div></div>
+  </div>
+  <div class="card">
+    <h2>Call list: top 25 accounts to contact first</h2>
+    <p class="note">Priority score 0–100 = 50 value + 30 risk + 20 whitespace (products not bought yet)</p>
+    <div class="filters"><label for="fT">Territory</label><select id="fT"></select><label for="fA">Action</label><select id="fA"></select></div>
+    <div style="overflow-x:auto"><table id="calls"></table></div>
+  </div>
+  <p class="foot">How it works: Python loads two CSV files into SQLite, SQL queries total revenue per territory, segment and account,
+  and a scoring step ranks every account. The same logic runs with live formulas in the Excel version.
+  Code: <a href="https://github.com/abdirisak-dev01/sales-territory-dashboard">github.com/abdirisak-dev01/sales-territory-dashboard</a></p>
+</div>
+<div class="tip" id="tip"></div></div>
+<script>
+const D = __DATA__;
+const $ = id => document.getElementById(id);
+const money = v => "$" + Math.round(v).toLocaleString("en-US");
+const short = v => Math.abs(v) >= 1e6 ? "$" + (v/1e6).toFixed(2) + "M" : "$" + Math.round(v/1e3) + "K";
+const pct = v => (v >= 0 ? "+" : "−") + Math.abs(v*100).toFixed(1) + "%";
+const NS = "http://www.w3.org/2000/svg";
+const el = (t, a, p) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; };
+const tip = $("tip");
+function showTip(ev, html){ tip.innerHTML = html; tip.style.display = "block";
+  const x = Math.min(ev.clientX + 14, innerWidth - tip.offsetWidth - 8); tip.style.left = x + "px"; tip.style.top = (ev.clientY + 14) + "px"; }
+const hideTip = () => tip.style.display = "none";
+const css = n => getComputedStyle(document.querySelector(".viz-root")).getPropertyValue(n).trim();
+
+// Lede + tiles
+const worst = [...D.territories].sort((a,b) => a.growth - b.growth)[0];
+const best = [...D.territories].sort((a,b) => b.growth - a.growth)[0];
+$("lede").innerHTML = `Revenue fell <b>${pct(D.growth).slice(1)}</b> to ${short(D.revenue_2026)} in 2026, driven by <b>${worst.territory} (${pct(worst.growth)})</b>, while ${best.territory} grew ${pct(best.growth)}. `
+  + `<b>${D.winback_accounts} customers</b> who spent ${short(D.winback_revenue_2025)} in 2025 have not ordered in 180+ days: the fastest revenue to win back.`;
+[["Revenue 2026", short(D.revenue_2026), pct(D.growth) + " vs 2025"],
+ ["Win-back accounts", D.winback_accounts, short(D.winback_revenue_2025) + " spent in 2025"],
+ ["Cross-sell accounts", D.actions["Cross-sell"], "buy 2 or fewer product types"],
+ ["Accounts analyzed", D.accounts, "5 territories, 6 segments"]].forEach(([k,v,d]) =>
+  $("tiles").insertAdjacentHTML("beforeend", `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d}</div></div>`));
+
+// Horizontal bars about zero (territory growth)
+function divBars(host, rows, labelKey){
+  const W = 500, rowH = 34, top = 6, left = 130, pad = 52, H = top + rows.length*rowH + 8;
+  const svg = el("svg", {viewBox:`0 0 ${W} ${H}`, width:"100%", role:"img"}, host);
+  const lo = Math.min(0, ...rows.map(r => r.growth)), hi = Math.max(0, ...rows.map(r => r.growth));
+  const x = v => left + pad + (v - lo) / (hi - lo) * (W - left - 2*pad), x0 = x(0);
+  el("line", {x1:x0, x2:x0, y1:top-2, y2:top+rows.length*rowH, stroke:css("--text-secondary"), "stroke-width":1}, svg);
+  rows.forEach((r,i) => {
+    const y = top + i*rowH + 7, pos = r.growth >= 0, w = Math.max(2, Math.abs(x(r.growth) - x0));
+    const t = el("text", {x:left-10, y:y+13, "text-anchor":"end", class:"lbl"}, svg); t.textContent = r[labelKey];
+    el("rect", {x: pos ? x0 : x0-w, y, width:w, height:18, rx:4, fill: pos ? css("--pos") : css("--neg")}, svg);
+    const v = el("text", {x: pos ? x0+w+6 : x0-w-6, y:y+13, "text-anchor": pos ? "start" : "end", class:"lbl"}, svg); v.textContent = pct(r.growth);
+    const hit = el("rect", {x:0, y:y-7, width:W, height:rowH, fill:"transparent"}, svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, `<b>${r[labelKey]}</b><br>2025: ${money(r.revenue_2025)}<br>2026: ${money(r.revenue_2026)}<br>Change: ${pct(r.growth)}<br>${r.accounts} accounts`));
+    hit.addEventListener("mouseleave", hideTip);
+  });
+}
+divBars($("terr"), [...D.territories].sort((a,b) => b.growth - a.growth), "territory");
+
+// Monthly line with crosshair
+(function(){
+  const m = D.monthly, W = 500, H = 230, L = 52, R = 12, T = 10, B = 28;
+  const svg = el("svg", {viewBox:`0 0 ${W} ${H}`, width:"100%", role:"img"}, $("trend"));
+  const max = Math.ceil(Math.max(...m.map(d => d.revenue)) / 5e5) * 5e5;
+  const X = i => L + i*(W-L-R)/(m.length-1), Y = v => T + (1 - v/max)*(H-T-B);
+  for (let v = 0; v <= max; v += max/4) {
+    el("line", {x1:L, x2:W-R, y1:Y(v), y2:Y(v), stroke:css("--grid")}, svg);
+    const t = el("text", {x:L-8, y:Y(v)+4, "text-anchor":"end"}, svg); t.textContent = short(v);
+  }
+  m.forEach((d,i) => { if (i % 6 === 0 || i === m.length-1) { const t = el("text", {x:X(i), y:H-8, "text-anchor": i === m.length-1 ? "end" : (i === 0 ? "start" : "middle")}, svg);
+    const [yy, mm] = d.month.split("-"); t.textContent = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+mm-1] + " " + yy.slice(2); } });
+  el("path", {d: m.map((d,i) => (i ? "L" : "M") + X(i) + " " + Y(d.revenue)).join(""), fill:"none", stroke:css("--series-1"), "stroke-width":2, "stroke-linejoin":"round"}, svg);
+  const cross = el("line", {y1:T, y2:H-B, stroke:css("--text-secondary"), "stroke-dasharray":"3 3", visibility:"hidden"}, svg);
+  const dot = el("circle", {r:5, fill:css("--series-1"), stroke:css("--surface-1"), "stroke-width":2, visibility:"hidden"}, svg);
+  const hit = el("rect", {x:L, y:T, width:W-L-R, height:H-T-B, fill:"transparent"}, svg);
+  hit.addEventListener("mousemove", ev => {
+    const r = svg.getBoundingClientRect(), px = (ev.clientX - r.left) * W / r.width;
+    const i = Math.max(0, Math.min(m.length-1, Math.round((px - L) / ((W-L-R)/(m.length-1))))), d = m[i];
+    cross.setAttribute("x1", X(i)); cross.setAttribute("x2", X(i)); cross.setAttribute("visibility", "visible");
+    dot.setAttribute("cx", X(i)); dot.setAttribute("cy", Y(d.revenue)); dot.setAttribute("visibility", "visible");
+    showTip(ev, `<b>${d.month}</b><br>${money(d.revenue)}`);
+  });
+  hit.addEventListener("mouseleave", () => { cross.setAttribute("visibility","hidden"); dot.setAttribute("visibility","hidden"); hideTip(); });
+})();
+
+// Action counts: single-color bars
+(function(){
+  const order = ["Win back","Save","Cross-sell","Grow"], desc = {"Win back":"No order in 180+ days","Save":"Spend down 20% or more","Cross-sell":"Buys 2 or fewer product types","Grow":"Healthy: keep growing"};
+  const W = 500, rowH = 40, L = 100, R = 50, H = order.length*rowH + 6;
+  const svg = el("svg", {viewBox:`0 0 ${W} ${H}`, width:"100%", role:"img"}, $("actions"));
+  const max = Math.max(...order.map(k => D.actions[k]));
+  order.forEach((k,i) => { const y = 6 + i*rowH, w = D.actions[k] / max * (W-L-R);
+    const t = el("text", {x:L-10, y:y+14, "text-anchor":"end", class:"lbl"}, svg); t.textContent = k;
+    el("rect", {x:L, y, width:w, height:20, rx:4, fill:css("--series-1")}, svg);
+    const v = el("text", {x:L+w+6, y:y+14, class:"lbl"}, svg); v.textContent = D.actions[k];
+    const s = el("text", {x:L, y:y+33, style:"font-size:11px"}, svg); s.textContent = desc[k];
+    const hit = el("rect", {x:0, y:y-4, width:W, height:rowH, fill:"transparent"}, svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, `<b>${k}</b>: ${D.actions[k]} accounts<br>${desc[k]}`)); hit.addEventListener("mouseleave", hideTip); });
+})();
+
+// Segment table (6 rows = a table, not a chart)
+$("segs").innerHTML = `<table><tr><th>Segment</th><th class="n">Accounts</th><th class="n">2025</th><th class="n">2026</th><th class="n">Change</th></tr>` +
+  D.segments.map(s => `<tr><td>${s.segment}</td><td class="n">${s.accounts}</td><td class="n">${short(s.revenue_2025)}</td><td class="n">${short(s.revenue_2026)}</td>
+  <td class="n" style="color:${s.growth < 0 ? css("--neg") : css("--pos")}">${pct(s.growth)}</td></tr>`).join("") + `</table>`;
+
+// Call list with filters
+const fT = $("fT"), fA = $("fA");
+["All", ...new Set(D.call_list.map(a => a.territory))].forEach(v => fT.add(new Option(v, v)));
+["All", "Win back", "Save", "Cross-sell", "Grow"].forEach(v => fA.add(new Option(v, v)));
+function drawCalls(){
+  const rows = D.call_list.filter(a => (fT.value === "All" || a.territory === fT.value) && (fA.value === "All" || a.action === fA.value));
+  $("calls").innerHTML = `<tr><th>#</th><th>Account</th><th>Territory</th><th>Segment</th><th>Action</th><th class="n">Score</th><th class="n">2025</th><th class="n">2026</th><th class="n">Days since order</th></tr>` +
+    (rows.length ? rows.map(a => `<tr><td>${D.call_list.indexOf(a)+1}</td><td>${a.account_name}</td><td>${a.territory}</td><td>${a.segment}</td><td><span class="pill">${a.action}</span></td>
+    <td class="n"><b>${(+a.priority_score).toFixed(1)}</b></td><td class="n">${short(+a.revenue_2025)}</td><td class="n">${short(+a.revenue_2026)}</td><td class="n">${a.days_since_order}</td></tr>`).join("")
+    : `<tr><td colspan="9" style="color:var(--text-secondary)">No accounts in the top 25 match these filters.</td></tr>`);
+}
+fT.onchange = fA.onchange = drawCalls; drawCalls();
+</script>
+</body>
+</html>

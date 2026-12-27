@@ -1,0 +1,653 @@
+{
+  "as_of": "2026-12-31",
+  "accounts": 240,
+  "revenue_2025": 20790282.34,
+  "revenue_2026": 20425728.92,
+  "growth": -0.0175,
+  "winback_accounts": 41,
+  "winback_revenue_2025": 3272498.57,
+  "actions": {
+    "Win back": 41,
+    "Save": 65,
+    "Cross-sell": 89,
+    "Grow": 45
+  },
+  "territories": [
+    {
+      "territory": "Greater Minnesota",
+      "accounts": 59,
+      "revenue_2025": 6099994.94,
+      "revenue_2026": 4696068.59,
+      "growth": -0.2302
+    },
+    {
+      "territory": "West Metro",
+      "accounts": 40,
+      "revenue_2025": 3911844.62,
+      "revenue_2026": 4693079.01,
+      "growth": 0.1997
+    },
+    {
+      "territory": "South Metro",
+      "accounts": 49,
+      "revenue_2025": 4257532.97,
+      "revenue_2026": 4198570.27,
+      "growth": -0.0138
+    },
+    {
+      "territory": "North Metro",
+      "accounts": 45,
+      "revenue_2025": 3097713.38,
+      "revenue_2026": 3706848.32,
+      "growth": 0.1966
+    },
+    {
+      "territory": "East Metro",
+      "accounts": 47,
+      "revenue_2025": 3423196.43,
+      "revenue_2026": 3131162.73,
+      "growth": -0.0853
+    }
+  ],
+  "segments": [
+    {
+      "segment": "Enterprise",
+      "accounts": 30,
+      "revenue_2025": 7291434.1,
+      "revenue_2026": 7112883.43,
+      "growth": -0.0245
+    },
+    {
+      "segment": "Healthcare",
+      "accounts": 37,
+      "revenue_2025": 4532267.66,
+      "revenue_2026": 4331397.47,
+      "growth": -0.0443
+    },
+    {
+      "segment": "Mid-Market",
+      "accounts": 52,
+      "revenue_2025": 3400417.25,
+      "revenue_2026": 3529651.89,
+      "growth": 0.038
+    },
+    {
+      "segment": "Education",
+      "accounts": 38,
+      "revenue_2025": 3055704.03,
+      "revenue_2026": 3318815.67,
+      "growth": 0.0861
+    },
+    {
+      "segment": "Government",
+      "accounts": 13,
+      "revenue_2025": 1170759.82,
+      "revenue_2026": 1072489.74,
+      "growth": -0.0839
+    },
+    {
+      "segment": "Small Business",
+      "accounts": 70,
+      "revenue_2025": 1339699.48,
+      "revenue_2026": 1060490.72,
+      "growth": -0.2084
+    }
+  ],
+  "categories": [
+    {
+      "category": "Cloud Services",
+      "revenue_2026": 4414309.26,
+      "buying_accounts": 83
+    },
+    {
+      "category": "Networking",
+      "revenue_2026": 3711152.63,
+      "buying_accounts": 80
+    },
+    {
+      "category": "Software Licenses",
+      "revenue_2026": 3254307.75,
+      "buying_accounts": 81
+    },
+    {
+      "category": "Security",
+      "revenue_2026": 3245710.74,
+      "buying_accounts": 84
+    },
+    {
+      "category": "Printers & Accessories",
+      "revenue_2026": 3185105.36,
+      "buying_accounts": 82
+    },
+    {
+      "category": "Laptops & Devices",
+      "revenue_2026": 2615143.18,
+      "buying_accounts": 74
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2025-01",
+      "revenue": 1357045.77
+    },
+    {
+      "month": "2025-02",
+      "revenue": 1686780.49
+    },
+    {
+      "month": "2025-03",
+      "revenue": 1680712.67
+    },
+    {
+      "month": "2025-04",
+      "revenue": 1639559.57
+    },
+    {
+      "month": "2025-05",
+      "revenue": 2164915.64
+    },
+    {
+      "month": "2025-06",
+      "revenue": 1954317.65
+    },
+    {
+      "month": "2025-07",
+      "revenue": 1660088.73
+    },
+    {
+      "month": "2025-08",
+      "revenue": 1863946.12
+    },
+    {
+      "month": "2025-09",
+      "revenue": 1726760.04
+    },
+    {
+      "month": "2025-10",
+      "revenue": 1512742.28
+    },
+    {
+      "month": "2025-11",
+      "revenue": 1747103.17
+    },
+    {
+      "month": "2025-12",
+      "revenue": 1796310.21
+    },
+    {
+      "month": "2026-01",
+      "revenue": 2038388.21
+    },
+    {
+      "month": "2026-02",
+      "revenue": 1446184.59
+    },
+    {
+      "month": "2026-03",
+      "revenue": 1962080.8
+    },
+    {
+      "month": "2026-04",
+      "revenue": 1661530.74
+    },
+    {
+      "month": "2026-05",
+      "revenue": 1725758.4
+    },
+    {
+      "month": "2026-06",
+      "revenue": 1357797.25
+    },
+    {
+      "month": "2026-07",
+      "revenue": 1616323.1
+    },
+    {
+      "month": "2026-08",
+      "revenue": 1721050.45
+    },
+    {
+      "month": "2026-09",
+      "revenue": 1823020.67
+    },
+    {
+      "month": "2026-10",
+      "revenue": 1926467.19
+    },
+    {
+      "month": "2026-11",
+      "revenue": 1568938.89
+    },
+    {
+      "month": "2026-12",
+      "revenue": 1578188.63
+    }
+  ],
+  "call_list": [
+    {
+      "account_id": "A218",
+      "account_name": "Ironwood Distribution",
+      "segment": "Enterprise",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 149,
+      "revenue_2025": 566327.54,
+      "revenue_2026": 59633.72,
+      "last_order": "2026-02-06",
+      "days_since_order": 328,
+      "categories_bought": 2,
+      "categories": "Laptops & Devices,Cloud Services",
+      "growth": -0.8947,
+      "priority_score": 95.2,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A080",
+      "account_name": "Maple Industries",
+      "segment": "Enterprise",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 671,
+      "revenue_2025": 404929.12,
+      "revenue_2026": 81545.37,
+      "last_order": "2026-08-22",
+      "days_since_order": 131,
+      "categories_bought": 1,
+      "categories": "Cloud Services",
+      "growth": -0.7986,
+      "priority_score": 91.0,
+      "action": "Save"
+    },
+    {
+      "account_id": "A029",
+      "account_name": "Northstar Holdings",
+      "segment": "Enterprise",
+      "territory": "South Metro",
+      "rep_id": "R02",
+      "employees": 187,
+      "revenue_2025": 319484.83,
+      "revenue_2026": 0.0,
+      "last_order": "2025-12-18",
+      "days_since_order": 378,
+      "categories_bought": 2,
+      "categories": "Networking,Cloud Services",
+      "growth": -1.0,
+      "priority_score": 89.3,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A219",
+      "account_name": "Falcon Financial",
+      "segment": "Enterprise",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 473,
+      "revenue_2025": 296321.93,
+      "revenue_2026": 137049.8,
+      "last_order": "2026-06-04",
+      "days_since_order": 210,
+      "categories_bought": 5,
+      "categories": "Printers & Accessories,Cloud Services,Software Licenses,Laptops & Devices,Networking",
+      "growth": -0.5375,
+      "priority_score": 79.4,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A189",
+      "account_name": "Falcon Health Partners",
+      "segment": "Healthcare",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 207,
+      "revenue_2025": 152101.86,
+      "revenue_2026": 0.0,
+      "last_order": "2025-11-27",
+      "days_since_order": 399,
+      "categories_bought": 1,
+      "categories": "Printers & Accessories",
+      "growth": -1.0,
+      "priority_score": 79.0,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A121",
+      "account_name": "Silverleaf Holdings",
+      "segment": "Enterprise",
+      "territory": "South Metro",
+      "rep_id": "R02",
+      "employees": 118,
+      "revenue_2025": 193189.6,
+      "revenue_2026": 101431.42,
+      "last_order": "2026-11-30",
+      "days_since_order": 31,
+      "categories_bought": 1,
+      "categories": "Cloud Services",
+      "growth": -0.475,
+      "priority_score": 76.5,
+      "action": "Save"
+    },
+    {
+      "account_id": "A141",
+      "account_name": "Copper City Services",
+      "segment": "Government",
+      "territory": "West Metro",
+      "rep_id": "R04",
+      "employees": 598,
+      "revenue_2025": 107849.15,
+      "revenue_2026": 19658.5,
+      "last_order": "2026-01-02",
+      "days_since_order": 363,
+      "categories_bought": 1,
+      "categories": "Cloud Services",
+      "growth": -0.8177,
+      "priority_score": 75.8,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A030",
+      "account_name": "Prairie Financial",
+      "segment": "Enterprise",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 2772,
+      "revenue_2025": 188771.45,
+      "revenue_2026": 100577.05,
+      "last_order": "2026-12-22",
+      "days_since_order": 9,
+      "categories_bought": 1,
+      "categories": "Networking",
+      "growth": -0.4672,
+      "priority_score": 75.7,
+      "action": "Save"
+    },
+    {
+      "account_id": "A127",
+      "account_name": "Falcon Medical Center",
+      "segment": "Healthcare",
+      "territory": "East Metro",
+      "rep_id": "R03",
+      "employees": 550,
+      "revenue_2025": 125159.71,
+      "revenue_2026": 0.0,
+      "last_order": "2025-11-30",
+      "days_since_order": 396,
+      "categories_bought": 1,
+      "categories": "Cloud Services",
+      "growth": -1.0,
+      "priority_score": 75.4,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A103",
+      "account_name": "Northstar Health Partners",
+      "segment": "Healthcare",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 266,
+      "revenue_2025": 176144.52,
+      "revenue_2026": 77460.08,
+      "last_order": "2026-10-31",
+      "days_since_order": 61,
+      "categories_bought": 1,
+      "categories": "Software Licenses",
+      "growth": -0.5602,
+      "priority_score": 74.7,
+      "action": "Save"
+    },
+    {
+      "account_id": "A090",
+      "account_name": "Summit Medical Center",
+      "segment": "Healthcare",
+      "territory": "East Metro",
+      "rep_id": "R03",
+      "employees": 933,
+      "revenue_2025": 100682.55,
+      "revenue_2026": 20259.13,
+      "last_order": "2026-07-04",
+      "days_since_order": 180,
+      "categories_bought": 1,
+      "categories": "Software Licenses",
+      "growth": -0.7988,
+      "priority_score": 74.6,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A048",
+      "account_name": "Oakridge Clinic",
+      "segment": "Healthcare",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 509,
+      "revenue_2025": 104395.58,
+      "revenue_2026": 34318.78,
+      "last_order": "2026-07-01",
+      "days_since_order": 183,
+      "categories_bought": 2,
+      "categories": "Security,Printers & Accessories",
+      "growth": -0.6713,
+      "priority_score": 73.5,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A044",
+      "account_name": "Lakeview School District",
+      "segment": "Education",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 877,
+      "revenue_2025": 80256.19,
+      "revenue_2026": 28561.88,
+      "last_order": "2026-04-23",
+      "days_since_order": 252,
+      "categories_bought": 1,
+      "categories": "Cloud Services",
+      "growth": -0.6441,
+      "priority_score": 73.1,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A050",
+      "account_name": "Falcon Technologies",
+      "segment": "Enterprise",
+      "territory": "North Metro",
+      "rep_id": "R01",
+      "employees": 341,
+      "revenue_2025": 97288.9,
+      "revenue_2026": 0.0,
+      "last_order": "2025-06-29",
+      "days_since_order": 550,
+      "categories_bought": 1,
+      "categories": "Printers & Accessories",
+      "growth": -1.0,
+      "priority_score": 72.1,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A014",
+      "account_name": "Falcon Distribution",
+      "segment": "Enterprise",
+      "territory": "Greater Minnesota",
+      "rep_id": "R05",
+      "employees": 440,
+      "revenue_2025": 190040.14,
+      "revenue_2026": 140040.78,
+      "last_order": "2026-12-06",
+      "days_since_order": 25,
+      "categories_bought": 1,
+      "categories": "Software Licenses",
+      "growth": -0.2631,
+      "priority_score": 71.6,
+      "action": "Save"
+    },
+    {
+      "account_id": "A036",
+      "account_name": "Northstar Clinic",
+      "segment": "Healthcare",
+      "territory": "South Metro",
+      "rep_id": "R02",
+      "employees": 698,
+      "revenue_2025": 206161.72,
+      "revenue_2026": 127181.44,
+      "last_order": "2026-12-18",
+      "days_since_order": 13,
+      "categories_bought": 2,
+      "categories": "Printers & Accessories,Security",
+      "growth": -0.3831,
+      "priority_score": 71.5,
+      "action": "Save"
+    },
+    {
+      "account_id": "A223",
+      "account_name": "Pinecrest Financial",
+      "segment": "Enterprise",
+      "territory": "East Metro",
+      "rep_id": "R03",
+      "employees": 1687,
+      "revenue_2025": 256499.51,
+      "revenue_2026": 168171.76,
+      "last_order": "2026-12-11",
+      "days_since_order": 20,
+      "categories_bought": 2,
+      "categories": "Laptops & Devices,Networking",
+      "growth": -0.3444,
+      "priority_score": 71.5,
+      "action": "Save"
+    },
+    {
+      "account_id": "A207",
+      "account_name": "Falcon Public Works",
+      "segment": "Government",
+      "territory": "West Metro",
+      "rep_id": "R04",
+      "employees": 172,
+      "revenue_2025": 134713.97,
+      "revenue_2026": 58987.71,
+      "last_order": "2026-11-27",
+      "days_since_order": 34,
+      "categories_bought": 1,
+      "categories": "Security",
+      "growth": -0.5621,
+      "priority_score": 70.2,
+      "action": "Save"
+    },
+    {
+      "account_id": "A211",
+      "account_name": "Prairie Technologies",
+      "segment": "Enterprise",
+      "territory": "South Metro",
+      "rep_id": "R02",
+      "employees": 110,
+      "revenue_2025": 389344.6,
+      "revenue_2026": 456938.61,
+      "last_order": "2026-12-24",
+      "days_since_order": 7,
+      "categories_bought": 1,
+      "categories": "Networking",
+      "growth": 0.1736,
+      "priority_score": 70.0,
+      "action": "Cross-sell"
+    },
+    {
+      "account_id": "A128",
+      "account_name": "Copper Manufacturing",
+      "segment": "Mid-Market",
+      "territory": "East Metro",
+      "rep_id": "R03",
+      "employees": 523,
+      "revenue_2025": 115300.43,
+      "revenue_2026": 0.0,
+      "last_order": "2025-12-16",
+      "days_since_order": 380,
+      "categories_bought": 2,
+      "categories": "Laptops & Devices,Software Licenses",
+      "growth": -1.0,
+      "priority_score": 69.8,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A009",
+      "account_name": "Meadow Learning Center",
+      "segment": "Education",
+      "territory": "North Metro",
+      "rep_id": "R01",
+      "employees": 397,
+      "revenue_2025": 114197.03,
+      "revenue_2026": 0.0,
+      "last_order": "2025-11-30",
+      "days_since_order": 396,
+      "categories_bought": 2,
+      "categories": "Cloud Services,Networking",
+      "growth": -1.0,
+      "priority_score": 69.5,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A043",
+      "account_name": "Aspen Family Care",
+      "segment": "Healthcare",
+      "territory": "North Metro",
+      "rep_id": "R01",
+      "employees": 511,
+      "revenue_2025": 76864.94,
+      "revenue_2026": 7813.43,
+      "last_order": "2026-01-02",
+      "days_since_order": 363,
+      "categories_bought": 1,
+      "categories": "Security",
+      "growth": -0.8983,
+      "priority_score": 69.0,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A070",
+      "account_name": "Bluewater Clinic",
+      "segment": "Healthcare",
+      "territory": "West Metro",
+      "rep_id": "R04",
+      "employees": 234,
+      "revenue_2025": 60912.18,
+      "revenue_2026": 42788.99,
+      "last_order": "2026-03-17",
+      "days_since_order": 289,
+      "categories_bought": 2,
+      "categories": "Networking,Cloud Services",
+      "growth": -0.2975,
+      "priority_score": 68.7,
+      "action": "Win back"
+    },
+    {
+      "account_id": "A042",
+      "account_name": "Ironwood Technologies",
+      "segment": "Enterprise",
+      "territory": "North Metro",
+      "rep_id": "R01",
+      "employees": 503,
+      "revenue_2025": 258380.84,
+      "revenue_2026": 303576.83,
+      "last_order": "2026-12-26",
+      "days_since_order": 5,
+      "categories_bought": 1,
+      "categories": "Cloud Services",
+      "growth": 0.1749,
+      "priority_score": 68.3,
+      "action": "Cross-sell"
+    },
+    {
+      "account_id": "A167",
+      "account_name": "Oakridge City Services",
+      "segment": "Government",
+      "territory": "East Metro",
+      "rep_id": "R03",
+      "employees": 651,
+      "revenue_2025": 72550.91,
+      "revenue_2026": 22331.45,
+      "last_order": "2026-01-29",
+      "days_since_order": 336,
+      "categories_bought": 2,
+      "categories": "Cloud Services,Software Licenses",
+      "growth": -0.6922,
+      "priority_score": 67.3,
+      "action": "Win back"
+    }
+  ]
+}
